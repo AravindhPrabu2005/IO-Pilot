@@ -1,0 +1,16 @@
+{
+  "name": "iopilot-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server exposing IoT LED control tools",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.3.1",
+    "serialport": "^12.0.0"
+  }
+}
